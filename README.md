@@ -150,3 +150,7 @@ For detailed setup instructions, see [Automation Setup](docs/authenticred_automa
 > Visit [AuthentiCred](https://authenticred-8a4c46d20c03.herokuapp.com/) or contact us 
 
 For more read the Documentation [here](https://richarddushime.github.io/AuthentiCred/authenticred_technical_documentation/)
+
+## License
+
+This project is licensed under the [MIT License](Licence.md).
